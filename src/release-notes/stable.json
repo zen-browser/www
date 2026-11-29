@@ -1560,5 +1560,73 @@
     "workflowId": 44224373786,
     "image": false,
     "date": "17/11/2026"
+  },
+  {
+    "version": "1.25b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Improved recovery from session backups, so spaces, pinned tabs and Essentials are less likely to be lost if session data is damaged.",
+        "issue": 14276
+      },
+      {
+        "description": "Fixed newly created spaces disappearing when switching away from them with the sidebar on the right side.",
+        "issue": 16630
+      },
+      {
+        "description": "Cmd/Ctrl+1-9 now skip glance tabs, so the shortcuts match the tabs shown in the sidebar.",
+        "issue": 12890
+      },
+      {
+        "description": "Fixed Cmd/Ctrl+T opening the floating URL bar instead of an extension's new tab page when an extension replaces it.",
+        "issue": 16692
+      },
+      {
+        "description": "The zoom level toast now only appears when you change the zoom with a keyboard shortcut, not when visiting sites with a different zoom level.",
+        "issue": 16703
+      },
+      {
+        "description": "Fixed the main window freezing when hovering the sidebar in compact mode with many tabs.",
+        "issue": 16727
+      },
+      {
+        "description": "Switching spaces and opening, closing or moving tabs now does less work, making them smoother.",
+        "issue": 16793
+      },
+      {
+        "description": "The playing media animation no longer uses resources while it is hidden or while the window is not focused.",
+        "issue": 16805
+      },
+      {
+        "description": "Fixed several memory leaks after closing windows or the Boosts editor.",
+        "issue": 16763
+      },
+      {
+        "description": "Kept the names of tabs renamed in Arc when importing from Arc.",
+        "issue": 16852
+      },
+      "Fixed the Windows taskbar staying visible over full-screen windows after switching back from another app.",
+      "Fixed Zen hanging on macOS 26 or later when opening Spotlight with many bookmarks.",
+      "Fixed low-resolution H.264 video being sent in WebRTC video calls with some services.",
+      "Fixed typing with an input method, such as Japanese or Korean, stopping after the first character in Canva Docs.",
+      "More bug fixes and improvements."
+    ],
+    "changes": [
+      "Glance now opens with Shift+click by default on new installs. Existing users keep their current shortcut, which can be changed in Settings.",
+      "On macOS, keyboard shortcuts assigned to Zen menu items in System Settings now replace the built-in shortcuts for those items.",
+      "Browsing history imported from Chrome now includes how often you visited each site, so your most visited sites rank higher in address bar suggestions."
+    ],
+    "features": [
+      "Updated to Firefox 161.0",
+      "Introducing Little Zen! A smaller, simpler Zen window, perfect for quick lookups and for links you only need for a moment.<br/><br/>Little Zen can be opened with a keyboard shortcut from any app, even while Zen isn't focused, and you can choose to have links from other apps open in it.",
+      "Zen now has its own settings window instead of using Firefox's preferences page.",
+      "Links can now be opened in a split view with Alt+click (Option+click on macOS), and in Little Zen with Ctrl+Alt+click (Cmd+Option+click on macOS).",
+      "Added support for importing from Dia on Windows.",
+      "Zen can now save and autofill credit card security codes (CVV/CVC). This is rolling out gradually."
+    ],
+    "security": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-131/",
+    "workflowId": 46268127976,
+    "image": false,
+    "date": "27/11/2026"
   }
 ]
