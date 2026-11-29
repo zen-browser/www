@@ -57,14 +57,19 @@ if (latestVersion.version.split('.').length > 2) {
         </li>
       </ul>
       <div class="flex flex-wrap gap-8 place-self-start xl:place-self-center">
-        <Button
-          href={`/release-notes#${latestVersion.version}`}
-          isPrimary
-          class="flex w-fit items-center gap-2"
-        >
-          <span>{whatsNew.readFullReleaseNotes}</span>
-          <ArrowRightIcon />
-        </Button>
+        <div class="flex flex-wrap gap-4">
+          <Button
+            href={`/release-notes#${latestVersion.version}`}
+            isPrimary
+            class="flex w-fit items-center gap-2"
+          >
+            <span>{whatsNew.readFullReleaseNotes}</span>
+            <ArrowRightIcon />
+          </Button>
+          <Button href="/donate" class="w-fit">
+            {whatsNew.donate}
+          </Button>
+        </div>
         <SocialMediaStrip gap="6" />
       </div>
     </div>

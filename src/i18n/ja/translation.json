@@ -429,7 +429,8 @@
       "title": "{latestVersion.version}の新機能！",
       "reportIssue": "問題を報告する",
       "joinDiscord": "Discordに参加",
-      "readFullReleaseNotes": "リリースノート全文を読む"
+      "readFullReleaseNotes": "リリースノート全文を読む",
+      "donate": "Zenを支援する"
     },
     "notFound": {
       "title": "ページが見つかりません",
