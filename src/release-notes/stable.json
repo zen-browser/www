@@ -1628,5 +1628,44 @@
     "workflowId": 46268127976,
     "image": false,
     "date": "27/11/2026"
+  },
+  {
+    "version": "1.25.1b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed Little Zen's hidden helper window on macOS showing up on every space, which broke space switching with tools like yabai and Stage Manager.",
+        "issue": 16906
+      },
+      {
+        "description": "Fixed the Little Zen address bar being clipped on some Linux setups, such as niri on Wayland.",
+        "issue": 16878
+      },
+      {
+        "description": "Fixed Little Zen opening endlessly after clicking an email link in a PDF.",
+        "issue": 16999
+      },
+      {
+        "description": "Inactive spaces are no longer visible to assistive technology.",
+        "issue": 16981
+      },
+      {
+        "description": "Fixed Cmd/Ctrl+T opening a new page instead of the floating URL bar when an extension manages the new tab page.",
+        "issue": 16893
+      },
+      "Fixed some macOS updates that need an administrator password failing and leaving Zen closed.",
+      "Fixed WebGL failing on some older Macs, which stopped some games and sites from loading.",
+      "Fixed insecure requests not being upgraded to HTTPS on some sites.",
+      "Fixed distorted popup menus and a severe memory leak on some KDE Plasma systems using Wayland, mostly with AMD graphics.",
+      "More bug fixes and improvements."
+    ],
+    "features": [
+      "Updated to Firefox 161.0.1",
+      "Added a customizable shortcut to open settings on Windows and Linux (Ctrl+, by default).",
+      "Zen's interface on macOS now appears in your system language in system menus and dialogs."
+    ],
+    "workflowId": 47375510574,
+    "image": false,
+    "date": "04/12/2026"
   }
 ]
