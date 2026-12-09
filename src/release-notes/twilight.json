@@ -1,6 +1,8 @@
 {
-  "version": "",
+  "version": "1.27t",
   "extra": "",
   "fixes": [],
-  "features": []
+  "features": [
+    "Introducing Integrations! Hover a pinned Google Calendar or Gmail tab, or one in your Essentials, to see a live preview of your upcoming events or unread mail without switching tabs. You can also create a new event or write a new message right from the preview.<br/><br/>Google Calendar Essentials can show the time until your next meeting, and each integration can be turned on or off in Settings > Tabs."
+  ]
 }
