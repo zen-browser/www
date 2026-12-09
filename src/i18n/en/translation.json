@@ -424,7 +424,8 @@
       "title": "What's New in {latestVersion.version}!",
       "reportIssue": "Report an issue",
       "joinDiscord": "Join our Discord",
-      "readFullReleaseNotes": "Read the full release notes"
+      "readFullReleaseNotes": "Read the full release notes",
+      "donate": "Donate"
     },
     "notFound": {
       "title": "Page Not Found",
