@@ -1,9 +1,6 @@
 {
-  "version": "1.26t",
+  "version": "",
   "extra": "",
   "fixes": [],
-  "features": [
-    "Spaces can now be locked! Right-click a space and choose \"Lock Space\" > \"Lock This Space\" to hide its tabs until you confirm it's you with Touch ID or your password on macOS, or Windows Hello or your PIN on Windows.<br/><br/>Locked spaces lock again when your computer sleeps or after 5 minutes of inactivity, and you can lock them at any time with \"Lock Now\". One unlock opens every locked space in every window.",
-    "Introducing Local Developer Mode! Pages served from localhost now show a developer toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor.<br/><br/>You can turn it off in Settings > Advanced."
-  ]
+  "features": []
 }

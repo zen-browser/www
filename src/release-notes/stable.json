@@ -1667,5 +1667,73 @@
     "workflowId": 47375510574,
     "image": false,
     "date": "04/12/2026"
+  },
+  {
+    "version": "1.26b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed bookmark menus being empty on macOS Tahoe.",
+        "issue": 17043
+      },
+      {
+        "description": "Fixed the floating search bar being very laggy.",
+        "issue": 16671
+      },
+      {
+        "description": "Fixed pressing Ctrl+B twice in sites like Google Docs opening the bookmarks sidebar.",
+        "issue": 17028
+      },
+      {
+        "description": "Fixed 1Password not autofilling logins in Little Zen.",
+        "issue": 17030
+      },
+      {
+        "description": "Little Zen no longer opens with the sidebar that is open in the main window.",
+        "issue": 17076
+      },
+      {
+        "description": "Fixed tabs moved from Little Zen to a space missing from session restore.",
+        "issue": 17087
+      },
+      {
+        "description": "The Little Zen address bar can now be dragged to move the window without selecting the URL.",
+        "issue": 17061
+      },
+      {
+        "description": "Pinned split views now show the unload button on hover.",
+        "issue": 16182
+      },
+      {
+        "description": "Muted tabs now show a slashed speaker icon, making them easier to tell apart from playing tabs.",
+        "issue": 17012
+      },
+      {
+        "description": "Fixed Live Folders sometimes showing outdated results.",
+        "issue": 17107
+      },
+      {
+        "description": "Fixed the loading bar reacting to tabs loading in the background.",
+        "issue": 17125
+      },
+      "Fixed the page jumping out of view while typing on some sites, such as the New York Times crossword.",
+      "Fixed context menu items sometimes appearing blank after an update.",
+      "Fixed address bar results covering the address bar in macOS full screen when the menu bar is shown.",
+      "Fixed some HDR videos looking washed out in full screen on Windows with a non-HDR display.",
+      "Windows are now restored to their saved positions on GNOME 51 and later.",
+      "More bug fixes and improvements."
+    ],
+    "features": [
+      "Updated to Firefox 162.0",
+      "Split views have been reworked! Each pane now has its own toolbar with its address, site information and a layout menu to move panes, add a split on any side, separate a tab, or switch between stacked and side by side layouts.<br/><br/>Pane toolbars take the color of their page, which can be turned off in Settings.",
+      "Spaces can now be locked! Right-click a space and choose \"Lock Space\" > \"Lock This Space\" to hide its tabs until you confirm it's you with Touch ID or your password on macOS, or Windows Hello or your PIN on Windows.<br/><br/>Locked spaces lock again when your computer sleeps or after 5 minutes of inactivity, and you can lock them at any time with \"Lock Now\". One unlock opens every locked space in every window.",
+      "Introducing Developer Mode! Pages served from localhost now show a toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor. It can be turned off for any site from its site information panel.",
+      "On macOS, right-clicking text now selects the word or link under the pointer, like other macOS apps.",
+      "On macOS, \"Use Selection for Find\" (Cmd+E) is now in the Edit menu."
+    ],
+    "security": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/",
+    "workflowId": 48284892979,
+    "image": false,
+    "date": "08/12/2026"
   }
 ]
