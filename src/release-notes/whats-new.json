@@ -1,3 +1,3 @@
 [
-  "Split views have been reworked! Each pane now has its own toolbar, tinted with its page's color, with a layout menu to move panes, add splits on any side, or switch between stacked and side by side layouts.<br/><br/>You can also lock your spaces to keep their tabs hidden until you confirm it's you with Touch ID, Windows Hello or your password. And for web developers, the new Developer Mode gives pages served from localhost a toolbar with quick access to the Inspector, Web Console and Network Monitor."
+  "Introducing Developer Mode! Pages served from localhost now get a toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor, so your local projects are always easy to tell apart and debug.<br/><br/>Developer Mode turns on automatically for local sites, and you can turn it off for any site from its site information panel."
 ]
