@@ -1,4 +1,3 @@
 [
-  "Introducing Little Zen! A smaller, simpler Zen window, perfect for quick lookups and for links you only need for a moment.<br/><br/>Little Zen can be opened with a keyboard shortcut from any app, even while Zen isn't focused, and you can choose to have links from other apps open in it.",
-  "1.25.1b"
+  "Introducing Developer Mode! Pages served from localhost now get a toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor, so your local projects are always easy to tell apart and debug.<br/><br/>Developer Mode turns on automatically for local sites, and you can turn it off for any site from its site information panel."
 ]

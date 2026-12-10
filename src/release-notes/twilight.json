@@ -1,9 +1,8 @@
 {
-  "version": "1.26t",
+  "version": "1.27t",
   "extra": "",
   "fixes": [],
   "features": [
-    "Spaces can now be locked! Right-click a space and choose \"Lock Space\" > \"Lock This Space\" to hide its tabs until you confirm it's you with Touch ID or your password on macOS, or Windows Hello or your PIN on Windows.<br/><br/>Locked spaces lock again when your computer sleeps or after 5 minutes of inactivity, and you can lock them at any time with \"Lock Now\". One unlock opens every locked space in every window.",
-    "Introducing Local Developer Mode! Pages served from localhost now show a developer toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor.<br/><br/>You can turn it off in Settings > Advanced."
+    "Introducing Integrations! Hover a pinned Google Calendar or Gmail tab, or one in your Essentials, to see a live preview of your upcoming events or unread mail without switching tabs. You can also create a new event or write a new message right from the preview.<br/><br/>Google Calendar Essentials can show the time until your next meeting, and each integration can be turned on or off in Settings > Tabs."
   ]
 }
