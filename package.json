@@ -51,7 +51,7 @@
     "tailwind-merge": "3.7.0",
     "tailwindcss": "4.3.3",
     "turbo": "2.11.7",
-    "typescript": "7.0.2",
+    "typescript": "6.0.3",
     "ua-parser-js": "2.0.10"
   },
   "devDependencies": {
