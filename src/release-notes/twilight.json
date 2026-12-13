@@ -2,6 +2,9 @@
   "version": "1.27t",
   "extra": "",
   "fixes": [],
+  "changes": [
+    "The \"Move Tab\" context menu has been cleaned up. It now lists your spaces grouped by profile, and each space lets you move tabs to its pinned tabs, today's tabs or any of its folders. The separate \"Move to Folder\" menu has been merged into it."
+  ],
   "features": [
     "Introducing Integrations! Hover a pinned tab or an Essential to see what's new on it without switching tabs: upcoming events on Google Calendar, unread mail on Gmail, recent pages on Notion and recent files on Figma. You can also create a new event, message, page or file right from the preview.<br/><br/>Google Calendar Essentials can show the time until your next meeting, with a button to join it once it starts. Pull requests in a GitHub Live Folder show their status and checks when hovered.<br/><br/>Integrations use each tab's own session, so nothing is sent anywhere else. Each one can be turned on or off in Settings > Integrations.",
     "Introducing site search! Type the name or address of a site like YouTube, GitHub, Reddit or Wikipedia in the address bar and press Tab to search it directly. It also works with your installed search engines and their keywords.",
