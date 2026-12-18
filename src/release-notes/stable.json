@@ -1735,5 +1735,76 @@
     "workflowId": 48284892979,
     "image": false,
     "date": "08/12/2026"
+  },
+  {
+    "version": "1.27b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed a crash when renaming a tab.",
+        "issue": 16537
+      },
+      {
+        "description": "Fixed dragging Little Zen by its address bar opening the address for editing when released.",
+        "issue": 17199
+      },
+      {
+        "description": "Fixed the floating address bar leaving an empty box behind when resizing a new window.",
+        "issue": 17212
+      },
+      {
+        "description": "Fixed the \"Add New Container\" popup being unusable when the window is maximized.",
+        "issue": 17229
+      },
+      {
+        "description": "Fixed the compact mode sidebar staying open while a tooltip is shown.",
+        "issue": 16525
+      },
+      {
+        "description": "Fixed the split preview staying open on the wrong side after quickly dragging a tab out of the sidebar.",
+        "issue": 17203
+      },
+      {
+        "description": "Fixed the Bookmarks sidebar shifting off screen when entering a split view with the sidebar on the right.",
+        "issue": 17261
+      },
+      {
+        "description": "The Library now notices downloaded files that were moved or deleted outside of Zen.",
+        "issue": 15913
+      },
+      {
+        "description": "Fixed RSS 1.0 Live Folders, such as Nature and Slashdot, loading empty.",
+        "issue": 13952
+      },
+      {
+        "description": "Fixed spaces imported from Arc having their pinned tabs in reverse order and their folders at the end.",
+        "issue": 17301
+      },
+      {
+        "description": "Fixed closed windows sometimes staying in memory on macOS.",
+        "issue": 17210
+      },
+      "Fixed Zen sometimes freezing for up to 30 seconds after starting on Windows, most often after an update.",
+      "Fixed the screen sharing prompt listing every open tab, making it hard to find a window or screen to share.",
+      "Fixed MitID chip security keys not being detected on Linux.",
+      "Fixed the macOS Now Playing widget not showing the playback position and duration after seeking in videos.",
+      "More bug fixes and improvements."
+    ],
+    "changes": [
+      "The \"Move Tab\" context menu has been cleaned up. It now lists your spaces grouped by profile, and each space lets you move tabs to its pinned tabs, today's tabs or any of its folders. The separate \"Move to Folder\" menu has been merged into it.",
+      "The developer toolbar is no longer shown in Little Zen, which already shows the page address."
+    ],
+    "features": [
+      "Updated to Firefox 162.0.1",
+      "Introducing Integrations! Hover a pinned tab or an Essential to see what's new on it without switching tabs: upcoming events on Google Calendar, unread mail on Gmail, recent pages on Notion and recent files on Figma. You can also create a new event, message, page or file right from the preview.<br/><br/>Google Calendar Essentials can show the time until your next meeting, with a button to join it once it starts. Pull requests in a GitHub Live Folder show their status and checks when hovered.<br/><br/>Integrations use each tab's own session, so nothing is sent anywhere else. Each one can be turned on or off in Settings > Integrations.",
+      "Introducing site search! Type the name or address of a site like YouTube, GitHub, Reddit or Wikipedia in the address bar and press Tab to search it directly. It also works with your installed search engines and their keywords.",
+      "Split views can now be added to Essentials! Add them from the tab context menu or by dragging them into Essentials, and they show up as a single tile with the icons of each pane.",
+      "Added \"Pin to Folder\" actions to the command bar. Press Ctrl+L (Cmd+L on macOS), type \"pin\" and part of a folder's name to move the current tab straight into that folder, even in another space.",
+      "Added a \"Rename Tab\" keyboard shortcut. It has no key by default and can be set in Settings."
+    ],
+    "security": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/",
+    "workflowId": 50136745644,
+    "image": false,
+    "date": "16/12/2026"
   }
 ]
