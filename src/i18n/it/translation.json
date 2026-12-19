@@ -1,0 +1,520 @@
+{
+  "routes": {
+    "index": {
+      "title": "Zen Browser",
+      "hero": {
+        "title": [
+          { "text": "benvenuto ", "highlight": false },
+          { "text": "in ", "highlight": false },
+          { "text": "\n", "highlight": false },
+          { "text": "un ", "highlight": false },
+          { "text": "internet ", "highlight": false },
+          { "text": "più calmo", "highlight": true }
+        ],
+        "description": [
+          "Bellissimo da vedere, attento alla privacy e ricco di funzionalità.",
+          "Ci importa della tua esperienza, non dei tuoi dati."
+        ],
+        "buttons": {
+          "beta": "La beta è ora disponibile!",
+          "support": "Sostienici ❤️"
+        }
+      },
+      "features": {
+        "titles": ["Produttività ", "al ", "suo meglio"],
+        "description": "Zen è pieno di funzionalità che ti aiutano a restare produttivo e concentrato. I browser dovrebbero essere strumenti che ti aiutano a portare a termine le cose, non distrazioni che ti tengono lontano dal lavoro.",
+        "featureTabs": {
+          "workspaces": {
+            "title": "Spazi di lavoro",
+            "description": "Organizza le tue schede in Spazi di lavoro per mantenere i tuoi progetti separati e in ordine, e passa dall’uno all’altro con facilità."
+          },
+          "compactMode": {
+            "title": "Modalità compatta",
+            "description": "La Modalità compatta di Zen ti offre più spazio sullo schermo nascondendo la barra delle schede quando non ti serve e mostrandola quando ne hai bisogno."
+          },
+          "glance": {
+            "title": "Glance",
+            "description": "Glance ti permette di passare rapidamente tra le schede che usi di più, senza dover scorrere la cronologia."
+          },
+          "splitView": {
+            "title": "Vista divisa",
+            "description": "La Vista divisa ti permette di vedere due schede affiancate, rendendo più facile confrontarle e passare dall’una all’altra."
+          }
+        }
+      },
+      "sponsors": {
+        "title": "I nostri sponsor",
+        "description": "Siamo grati ai nostri sponsor per il loro sostegno. Ci aiutano a mantenere vivo il progetto.<br />Puoi anche far parte di questo viaggio <a href=\"/donate\" class=\"zen-link\">donando direttamente a noi</a>!",
+        "sponsors": {
+          "tuta": {
+            "name": "Tuta",
+            "url": "https://tuta.com/"
+          },
+          "blacksmith": {
+            "name": "BlackSmith",
+            "url": "https://www.blacksmith.sh/"
+          },
+          "crowdin": {
+            "name": "Crowdin",
+            "url": "https://crowdin.com/"
+          }
+        }
+      },
+      "community": {
+        "title": ["I nostri ", "valori ", "fondamentali"],
+        "description": "Per noi non è solo una priorità, ma una necessità fare in modo che Zen trovi sempre il giusto equilibrio tra bellezza, prestazioni e privacy.",
+        "lists": {
+          "freeAndOpenSource": {
+            "title": "Gratuito e open source",
+            "description": "Zen è un software gratuito e open source, il che significa che puoi usarlo senza alcun costo e modificarlo secondo le tue esigenze."
+          },
+          "simpleYetPowerful": {
+            "title": "Semplice ma potente",
+            "description": "Zen è semplice da usare, ma abbastanza potente da gestire le tue attività quotidiane."
+          },
+          "privateAndAlwaysUpToDate": {
+            "title": "Privato e sempre aggiornato",
+            "description": "Zen è privato e sempre aggiornato, il che significa che puoi usarlo senza alcun costo e modificarlo secondo le tue esigenze."
+          }
+        },
+        "images": {
+          "community": {
+            "alt": "Community"
+          }
+        }
+      }
+    },
+    "mods": {
+      "title": "Zen Mods",
+      "description": "Sfoglia la nostra variegata raccolta di Zen Mods, plugin e temi creati dalla community per Zen Browser. Scopri un tema adatto a ogni stato d’animo e un plugin per ogni esigenza. Inizia oggi a personalizzare la tua esperienza di navigazione!",
+      "pagination": {
+        "pagination": "{input} di {totalPages} ({totalItems} elementi)"
+      },
+      "search": "Digita per cercare...",
+      "by": "di",
+      "sort": {
+        "lastCreated": "Ultimi creati",
+        "lastUpdated": "Ultimi aggiornati",
+        "perPage": "Per pagina"
+      },
+      "noResults": "Nessun risultato trovato",
+      "noResultsDescription": "Prova a cercare un altro termine o ricontrolla più tardi.",
+      "slug": {
+        "title": "{name} - Zen Mods",
+        "description": "Scopri di più sulla mod {name} disponibile per Zen Browser",
+        "alert": {
+          "description": "Devi avere Zen Browser installato per installare questo tema.",
+          "button": "Scarica ora!"
+        },
+        "createdBy": "Creato da {author} • <b>v{version}</b>",
+        "creationDate": "Data di creazione: <b>{createdAt}</b>",
+        "latestUpdate": "Ultimo aggiornamento: <b>{updatedAt}</b>",
+        "visitModHomepage": "Visita la homepage della mod",
+        "installMod": "Installa la mod 🎉",
+        "uninstallMod": "Disinstalla la mod",
+        "back": "Indietro"
+      }
+    },
+    "releaseNotes": {
+      "topSection": {
+        "title": "Changelog",
+        "description": "Resta aggiornato sulle ultime novità di Zen, ora alla versione <a class=\"zen-link\" href=\"#{latestVersion}\">{latestVersion}</a>! Abbiamo lavorato sodo per rendere Zen Browser il migliore possibile. Grazie a tutti per il vostro feedback! ❤️"
+      },
+      "list": {
+        "support": "Dacci una mano!",
+        "navigateToVersion": "Vai alla versione..."
+      },
+      "itemType": {
+        "fix": "Corretto",
+        "feature": "Aggiunto",
+        "known": "Noto",
+        "break": "Incompatibile",
+        "theme": "Tema",
+        "security": "Sicurezza",
+        "change": "Modifica"
+      },
+      "backToTop": "Torna all’inizio",
+      "chooseVersion": "Scegli la versione",
+      "components": {
+        "releaseNoteItem": {
+          "twilight": "Twilight",
+          "twilightChanges": "Modifiche di Twilight",
+          "releaseChanges": "v{version}",
+          "firefoxVersion": "Firefox {version}",
+          "githubRelease": "Release su GitHub",
+          "workflowRun": "Esecuzione del workflow",
+          "compareChanges": "Confronta le modifiche",
+          "twilightWarning": "Tieni presente che Twilight è una versione di pre-rilascio di Zen Browser. Potrebbe contenere bug e funzionalità non ancora completate.",
+          "reportIssues": " Se riscontri problemi, segnalali nella <a rel=\"noopener noreferrer\" target=\"_blank\" href=\"https://github.com/zen-browser/desktop/issues/\" class=\"zen-link\">pagina delle segnalazioni</a>.",
+          "learnMore": "Scopri di più",
+          "viewIssue": "Visualizza la segnalazione numero {issue} su GitHub"
+        }
+      },
+      "slug": {
+        "title": "Note di rilascio",
+        "redirect": "Reindirizzamento alle note di rilascio della versione {version}..."
+      }
+    },
+    "about": {
+      "title": "Informazioni su Zen",
+      "description": "Siamo semplicemente un gruppo di sviluppatori e designer a cui sta a cuore la tua esperienza sul web. Crediamo che internet debba essere un luogo in cui puoi esplorare, imparare e connetterti senza preoccuparti che i tuoi dati vengano raccolti.",
+      "littleHelp": "Un piccolo aiuto?",
+      "mainTeam": {
+        "title": "Team principale",
+        "description": "Questo elenco mostra i membri del team principale che lavorano sodo per offrirti la migliore esperienza di navigazione.",
+        "subTitle": {
+          "browser": "Browser",
+          "website": "Sito web e branding"
+        },
+        "members": {
+          "browser": {
+            "mauro": {
+              "name": "Mauro V.",
+              "description": "Creatore, sviluppatore principale",
+              "link": "https://cheff.dev/"
+            },
+            "jan": {
+              "name": "Jan Heres",
+              "description": "Collaboratore attivo, aiuta con le build per macOS",
+              "link": "https://janheres.eu/"
+            },
+            "bryan": {
+              "name": "Bryan Galdámez",
+              "description": "Grande collaboratore sulle funzionalità dei temi",
+              "link": "https://josuegalre.netlify.app/"
+            },
+            "oscar": {
+              "name": "Oscar Gonzalez",
+              "description": "Site Reliability Engineer (SRE) e firma del codice.",
+              "link": false
+            },
+            "daniel": {
+              "name": "Daniel García",
+              "description": "Responsabile del certificato macOS e della notarizzazione dell’app",
+              "link": false
+            },
+            "brhm": {
+              "name": "BrhmDev",
+              "description": "Collaboratore attivo con ottimi contributi",
+              "link": "https://github.com/BrhmDev"
+            },
+            "kristijanribaric": {
+              "name": "Kristijan Ribaric",
+              "description": "Collaboratore attivo su viste divise e spazi di lavoro",
+              "link": "https://github.com/kristijanribaric"
+            },
+            "larvey": {
+              "name": "Larvey",
+              "description": "Manutentore del pacchetto AUR",
+              "link": "https://github.com/LarveyOfficial/"
+            },
+            "studio": {
+              "name": "Studio Movie Girl",
+              "description": "Grande collaboratrice sul generatore di gradienti",
+              "link": "https://github.com/StudioMovieGirl"
+            }
+          },
+          "website": {
+            "taroj1205": {
+              "name": "Shintaro Jokagi",
+              "description": "Architetto principale del sito web, alla guida del refactoring e dei miglioramenti tecnici",
+              "link": "https://github.com/taroj1205"
+            },
+            "jace": {
+              "name": "Jace",
+              "description": "Contribuisce al design e al branding del sito web",
+              "link": "https://x.com/JaceThings"
+            },
+            "canoa": {
+              "name": "Canoa",
+              "description": "Collaboratore attivo, molto presente nella gestione delle segnalazioni e del sito web",
+              "link": "https://thatcanoa.org/"
+            },
+            "adam": {
+              "name": "Adam",
+              "description": "Branding e design",
+              "link": "https://cybrneon.xyz/"
+            },
+            "n7itro": {
+              "name": "n7itro",
+              "description": "Collaboratore attivo e autore delle note di rilascio",
+              "link": "https://github.com/n7itro"
+            },
+            "jafeth": {
+              "name": "Jafeth Garro",
+              "description": "Autore della documentazione",
+              "link": "https://iamjafeth.com/"
+            }
+          }
+        }
+      },
+      "contributors": {
+        "title": "Collaboratori",
+        "description": "Questo elenco mostra i collaboratori che ci hanno aiutato a rendere Zen Browser il migliore possibile.",
+        "browser": "Browser",
+        "website": "Sito web"
+      }
+    },
+    "donate": {
+      "title": "Dona",
+      "description": "Siamo un piccolo team di sviluppatori che lavora sodo per offrirti la migliore esperienza di navigazione. Se ti piace quello che facciamo, valuta di sostenerci.",
+      "patreon": {
+        "title": "Patreon",
+        "description": "Patreon ti permette di sostenerci con una donazione mensile. Puoi scegliere il livello di supporto più adatto a te.",
+        "button": "Vai a Patreon"
+      },
+      "koFi": {
+        "title": "Ko-fi",
+        "description": "Ko-fi ti permette di sostenerci con una donazione una tantum. Puoi scegliere l’importo più adatto a te. Sono disponibili anche donazioni mensili.",
+        "button": "Vai a Ko-fi"
+      }
+    },
+    "download": {
+      "title": "Inizia il tuo viaggio",
+      "description": "Scarica Zen per la tua piattaforma e scopri un modo di navigare su internet più consapevole.<br/>Zen è disponibile per macOS, Windows e Linux.",
+      "twilightInfo": "Stai visualizzando le versioni Twilight. Sono build di pre-rilascio di Zen Browser con le più recenti funzionalità e aggiornamenti sperimentali.",
+      "beta": "Zen è attualmente in ",
+      "otherDownload": "Se il tuo dispositivo è stato rilevato in modo errato, <a href='https://github.com/zen-browser/desktop/releases/latest/' class='zen-link'>consulta gli altri download</a>.<br />Segnala eventuali problemi su <a href='https://github.com/zen-browser/desktop/issues/new/choose' class='zen-link ml-[1px]'>GitHub</a>.",
+      "alertInfo": {
+        "description": "Stai visualizzando le versioni Twilight. Sono build di pre-rilascio di Zen Browser con le più recenti funzionalità e aggiornamenti sperimentali."
+      },
+      "platformSelector": {
+        "title": "Selettore della piattaforma",
+        "description": "Seleziona la tua piattaforma per scaricare Zen."
+      },
+      "additionalResources": {
+        "title": "Risorse aggiuntive",
+        "sourceCode": {
+          "title": "Codice sorgente",
+          "description": "Esplora il codice sorgente di Zen su GitHub. Contribuisci al progetto o crea la tua versione."
+        },
+        "documentation": {
+          "title": "Documentazione",
+          "description": "Accedi a documentazione completa, guide e tutorial su Zen."
+        }
+      },
+      "securityNotice": {
+        "title": "Download verificati e sicuri",
+        "description": "Tutti i download di Zen sono firmati e verificati per la tua sicurezza. Ti consigliamo di scaricare direttamente dal nostro sito ufficiale o dal repository GitHub. Se il download sembra danneggiato o viene segnalato dal tuo antivirus, <a href='https://github.com/zen-browser/desktop/issues/new/choose' class='zen-link ml-1'>segnalacelo</a>."
+      },
+      "platformNames": {
+        "mac": "macOS",
+        "windows": "Windows",
+        "linux": "Linux"
+      },
+      "platformDescriptions": {
+        "mac": "Funziona sia sui nuovi Mac Apple (serie M) sia sui Mac Intel più datati.<br />Richiede macOS 11.0 o successivo.",
+        "windows": "Funziona su Windows 10 e Windows 11.<br />Non sai quale versione scegliere? La maggior parte delle persone dovrebbe scegliere il programma di installazione a 64 bit.",
+        "linux": "Funziona con molte versioni di Linux.<br />Scegli il download adatto al tuo sistema."
+      },
+      "links": {
+        "macos": { "universal": "Universale" },
+        "windows": { "64bit": "64-bit (consigliato)", "ARM64": "ARM64" },
+        "linux": {
+          "flathub": "Flathub",
+          "x86_64": "Tarball",
+          "aarch64": "Tarball"
+        }
+      },
+      "buttonCard": {
+        "copy": "Copia",
+        "showChecksum": "Mostra SHA-256",
+        "beta": "Beta"
+      }
+    },
+    "privacyPolicy": {
+      "title": "Informativa sulla privacy",
+      "lastUpdated": "Ultimo aggiornamento: 2025-02-5",
+      "sections": {
+        "introduction": {
+          "title": "Introduzione",
+          "body": "Benvenuto in Zen! La tua privacy è la nostra priorità. Questa Informativa sulla privacy descrive i tipi di informazioni personali che raccogliamo, come le utilizziamo e le misure che adottiamo per proteggere i tuoi dati quando usi Zen.",
+          "summary": "Non vendiamo dati - Non raccogliamo dati - Non ti tracciamo"
+        },
+        "noCollect": {
+          "title": "1. Informazioni che non raccogliamo",
+          "body": "Zen è progettato con la privacy in mente. Non raccogliamo, archiviamo né condividiamo alcun tuo dato personale. Ecco cosa significa:"
+        },
+        "noTelemetry": {
+          "title": "1.1. Nessuna telemetria",
+          "body": "Non raccogliamo alcun dato di telemetria né segnalazioni di arresto anomalo.",
+          "body2": "Zen ha eliminato la telemetria integrata in Mozilla Firefox. Abbiamo rimosso ogni raccolta di dati di telemetria e le segnalazioni di arresto anomalo."
+        },
+        "noPersonalData": {
+          "title": "1.2. Nessuna raccolta di dati personali",
+          "body": "Zen non raccoglie alcuna informazione personale come il tuo indirizzo IP, la cronologia di navigazione, le ricerche o i dati dei moduli."
+        },
+        "noThirdParty": {
+          "title": "1.3. Nessun tracciamento da parte di terzi",
+          "body": "Non consentiamo a tracker o strumenti di analisi di terze parti di operare all’interno di Zen. La tua attività di navigazione resta completamente privata e non viene condivisa con alcuna terza parte. Mozilla non è considerata una terza parte in quanto è la base di Zen."
+        },
+        "externalConnections": {
+          "title": "1.4. Connessioni esterne effettuate all’avvio",
+          "body": "All’avvio Zen può effettuare connessioni esterne per verificare la disponibilità di aggiornamenti e assicurarsi che il browser sia aggiornato per quanto riguarda plugin e componenti aggiuntivi, controllare la connettività e utilizzare i servizi di geolocalizzazione e notifiche push, al fine di rispettare gli standard web. Noi di Zen non raccogliamo alcun dato da queste connessioni, ma potrebbero essere registrate da servizi di terze parti o dai siti web che visiti. Queste connessioni sono necessarie per il corretto funzionamento del browser e non vengono utilizzate per il tracciamento o la profilazione. Possono essere disattivate tramite i flag del browser (about:config)."
+        },
+        "localStorage": {
+          "title": "2. Informazioni archiviate localmente sul tuo dispositivo"
+        },
+        "browsingData": {
+          "title": "2.1. Dati di navigazione",
+          "body": "Zen archivia alcuni dati localmente sul tuo dispositivo per migliorare la tua esperienza di navigazione. Questi includono:"
+        },
+        "cookies": {
+          "title": "Cookie",
+          "body": "I cookie sono archiviati localmente sul tuo dispositivo e non vengono condivisi con Zen né con terze parti. Hai il pieno controllo sulla gestione dei cookie tramite le impostazioni del browser."
+        },
+        "cache": {
+          "title": "Cache e file temporanei",
+          "body": "Zen può archiviare localmente file di cache e altri dati temporanei per migliorare le prestazioni. Questi file possono essere eliminati in qualsiasi momento tramite le impostazioni del browser."
+        },
+        "settings": {
+          "title": "2.2. Impostazioni e preferenze",
+          "body": "Tutte le personalizzazioni, le impostazioni e le preferenze che definisci in Zen sono archiviate localmente sul tuo dispositivo. Non abbiamo accesso a questi dati né alcun controllo su di essi."
+        },
+        "sync": {
+          "title": "3. Funzione di sincronizzazione",
+          "body": "Zen offre una funzione “Sync”, implementata tramite la funzione Sync di Mozilla Firefox. Questa funzione ti permette di sincronizzare segnalibri, cronologia, password e altri dati su più dispositivi. Perché funzioni, i tuoi dati vengono crittografati e archiviati sui server di Mozilla e trattati in conformità con la loro Informativa sulla privacy. Noi di Zen non possiamo visualizzare nessuno di questi dati.",
+          "link1": "Mozilla Firefox Sync",
+          "link2": "Ecco come archiviamo le tue password"
+        },
+        "addons": {
+          "title": "4. Componenti aggiuntivi e “Mods”",
+          "body": "Puoi installare componenti aggiuntivi da addons.mozilla.org. Zen controlla periodicamente la disponibilità di aggiornamenti per questi componenti.\nPuoi anche installare “Mods” da zen-browser.app/mods. Queste Mods sono ospitate dai nostri servizi e seguono la stessa informativa sulla privacy del nostro sito web. Non raccogliamo alcun dato da queste Mods: sono puri contenuti statici che vengono scaricati sul tuo dispositivo."
+        },
+        "security": {
+          "title": "5. Sicurezza dei dati",
+          "body": "Anche se Zen non raccoglie i tuoi dati, ci impegniamo a proteggere le informazioni archiviate localmente sul tuo dispositivo e, se usi la funzione Sync, i dati crittografati archiviati sui server di Mozilla. Ti consigliamo di usare password sicure, attivare la crittografia del dispositivo e aggiornare regolarmente il software per mantenere i tuoi dati al sicuro.",
+          "note": "Tieni presente che la maggior parte delle misure di sicurezza è gestita da Mozilla Firefox."
+        },
+        "control": {
+          "title": "6. Il tuo controllo",
+          "deletionTitle": "6.1. Eliminazione dei dati",
+          "deletionBody": "Hai il pieno controllo su tutti i dati archiviati localmente sul tuo dispositivo da Zen. Puoi cancellare i dati di navigazione, i cookie e la cache in qualsiasi momento tramite le impostazioni del browser."
+        },
+        "website": {
+          "title": "7. Il nostro sito web e i nostri servizi",
+          "body": "Il sito web e i servizi di Zen non utilizzano servizi di analisi, tracciamento o CDN di terze parti. Non raccogliamo alcuna informazione personale dagli utenti che visitano il nostro sito web. Il sito è ospitato su Cloudflare con analisi e tracciamento disattivati; Cloudflare potrebbe comunque raccogliere alcuni dati analitici dalle richieste HTTP per offrire miglioramenti di sicurezza e prestazioni. Tuttavia, questi dati non sono collegati ad alcuna informazione personale e non vengono utilizzati per il tracciamento.",
+          "externalLinksTitle": "7.1. Link esterni",
+          "externalLinksBody": "Zen può contenere link a siti web o servizi esterni che non sono di nostra proprietà né da noi gestiti. Non siamo responsabili dei contenuti o delle pratiche sulla privacy di tali siti. Ti consigliamo di leggere le informative sulla privacy di questi siti prima di fornire loro qualsiasi informazione personale."
+        },
+        "changes": {
+          "title": "8. Modifiche a questa Informativa sulla privacy",
+          "body": "Potremmo aggiornare questa Informativa sulla privacy di tanto in tanto per riflettere cambiamenti nelle nostre pratiche o nei requisiti di legge. Ti avviseremo di eventuali modifiche significative aggiornando la data di entrata in vigore in cima a questa informativa. L’uso continuato di Zen dopo tali modifiche costituisce l’accettazione dei nuovi termini."
+        },
+        "otherTelemetry": {
+          "title": "9. Altra telemetria effettuata da Mozilla Firefox",
+          "body": "Cerchiamo di disattivare ogni raccolta di dati di telemetria in Zen, ma potremmo averne tralasciata qualcuna. Consulta i link qui sotto per maggiori informazioni.",
+          "firefoxPrivacyNotice": "Informativa sulla privacy di Firefox",
+          "forMoreInformation": "per maggiori informazioni."
+        },
+        "contact": {
+          "title": "10. Contattaci",
+          "body": "Se hai domande o dubbi su questa Informativa sulla privacy o su Zen, contattaci qui:",
+          "discord": "Discord: ",
+          "discordLink": "Discord di Zen",
+          "github": "GitHub: ",
+          "githubLink": "Organizzazione"
+        }
+      }
+    },
+    "welcome": {
+      "title": ["Benvenuto ", "in ", "Zen!"]
+    },
+    "whatsNew": {
+      "title": "Novità di {latestVersion.version}!",
+      "reportIssue": "Segnala un problema",
+      "joinDiscord": "Unisciti al nostro Discord",
+      "readFullReleaseNotes": "Leggi le note di rilascio complete",
+      "donate": "Dona"
+    },
+    "notFound": {
+      "title": "Pagina non trovata",
+      "description": "Spiacenti, la pagina che stai cercando non esiste o è stata spostata.",
+      "button": "Torna alla home"
+    }
+  },
+  "layout": {
+    "index": {
+      "title": "Zen Browser",
+      "description": "Bellissimo da vedere, attento alla privacy e ricco di funzionalità."
+    },
+    "mods": {
+      "title": "Zen Mods",
+      "description": "Sfoglia la nostra variegata raccolta di Zen Mods, plugin e temi creati dalla community per Zen. Scopri un tema adatto a ogni stato d’animo e un plugin per ogni esigenza. Inizia oggi a personalizzare la tua esperienza di navigazione!"
+    },
+    "releaseNotes": {
+      "title": "Note di rilascio - Zen",
+      "description": "Resta aggiornato sulle ultime novità di Zen, ora alla versione {latestVersion}! Abbiamo lavorato sodo per rendere Zen il migliore possibile. Grazie a tutti per il vostro feedback! ❤️"
+    },
+    "about": {
+      "title": "Informazioni su Zen",
+      "description": "Siamo semplicemente un gruppo di sviluppatori e designer a cui sta a cuore la tua esperienza sul web. Crediamo che internet debba essere un luogo in cui puoi esplorare, imparare e connetterti senza preoccuparti che i tuoi dati vengano raccolti."
+    },
+    "donate": {
+      "title": "Dona - Zen",
+      "description": "Siamo un piccolo team di sviluppatori che lavora sodo per offrirti la migliore esperienza di navigazione. Se ti piace quello che facciamo, valuta di sostenerci."
+    },
+    "download": {
+      "title": "Scarica - Zen",
+      "description": "Scarica Zen per la tua piattaforma e scopri un modo di navigare su internet più consapevole."
+    },
+    "privacyPolicy": {
+      "title": "Informativa sulla privacy - Zen",
+      "description": "La tua privacy è la nostra priorità. Questa Informativa sulla privacy descrive i tipi di informazioni personali che raccogliamo, come le utilizziamo e le misure che adottiamo per proteggere i tuoi dati quando usi Zen."
+    },
+    "welcome": {
+      "title": "Benvenuto!",
+      "description": "Benvenuto in Zen!"
+    },
+    "whatsNew": {
+      "title": "Novità di {latestVersion.version}!"
+    }
+  },
+  "components": {
+    "footer": {
+      "title": "Zen Browser",
+      "description": "Bellissimo da vedere, attento alla privacy e ricco di funzionalità. Ci importa della tua esperienza, non dei tuoi dati.",
+      "download": "Scarica",
+      "followUs": "Seguici",
+      "aboutUs": "Chi siamo",
+      "teamAndContributors": "Team e collaboratori",
+      "privacyPolicy": "Informativa sulla privacy",
+      "getStarted": "Inizia",
+      "documentation": "Documentazione",
+      "zenMods": "Zen Mods",
+      "releaseNotes": "Note di rilascio",
+      "getHelp": "Ottieni aiuto",
+      "securtiy": "Sicurezza",
+      "discord": "Discord",
+      "uptimeStatus": "Stato del servizio",
+      "reportAnIssue": "Segnala un problema",
+      "twilight": "Twilight",
+      "madeWith": "Fatto con <span aria-label='amore'>❤️</span> dal <a href='{link}' class='zen-link inline-block font-bold'>Team Zen</a>"
+    },
+    "nav": {
+      "brand": "Zen Browser",
+      "menu": {
+        "gettingStarted": "Per iniziare",
+        "usefulLinks": "Link utili",
+        "mods": "Mods",
+        "download": "Scarica",
+        "discord": "Discord",
+        "releaseNotes": "Note di rilascio",
+        "zenMods": "Zen Mods",
+        "tryZenMods": "Prova Zen Mods",
+        "zenModsDesc": "Personalizza la tua esperienza di navigazione con Zen Mods.",
+        "releaseNotesDesc": "Resta aggiornato sulle ultime funzionalità e miglioramenti.",
+        "discordDesc": "Unisciti alla nostra community su Discord per chattare con altri utenti di Zen!",
+        "donate": "Dona",
+        "donateDesc": "Sostieni lo sviluppo di Zen con una donazione.",
+        "aboutUs": "Chi siamo 🌟",
+        "aboutUsDesc": "Scopri di più sul team dietro Zen.",
+        "documentation": "Documentazione",
+        "documentationDesc": "Scopri come usare Zen con la nostra documentazione.",
+        "github": "GitHub",
+        "githubDesc": "Contribuisci allo sviluppo di Zen su GitHub.",
+        "menu": "Menu"
+      }
+    }
+  }
+}
