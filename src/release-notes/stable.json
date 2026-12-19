@@ -1806,5 +1806,30 @@
     "workflowId": 50136745644,
     "image": false,
     "date": "16/12/2026"
+  },
+  {
+    "version": "1.27.1b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed several theme issues introduced in 1.27b.",
+        "issue": 17409
+      },
+      {
+        "description": "Fixed Little Zen not closing when opening a shared item.",
+        "issue": 17421
+      },
+      {
+        "description": "Zen no longer preloads a new tab page in the background when it isn't needed, saving memory.",
+        "issue": 17394
+      },
+      "More bug fixes and improvements."
+    ],
+    "features": [
+      "Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings."
+    ],
+    "workflowId": 50426902647,
+    "image": false,
+    "date": "19/12/2026"
   }
 ]
