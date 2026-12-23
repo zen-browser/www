@@ -1,4 +1,4 @@
-import releaseNotesStable from './release-notes/stable.json'
+import releaseNotesStable from './release-notes/stable.json' with { type: 'json' }
 
 type FixWithIssue = {
   description: string
@@ -28,7 +28,7 @@ export type ReleaseNote = {
 }
 
 export const releaseNotes: ReleaseNote[] = releaseNotesStable.reverse()
-export { default as releaseNotesTwilight } from './release-notes/twilight.json'
+export { default as releaseNotesTwilight } from './release-notes/twilight.json' with { type: 'json' }
 
 export function getReleaseNoteFirefoxVersion(releaseNote: ReleaseNote): string | null {
   // Check if "firefox" is on the feature list

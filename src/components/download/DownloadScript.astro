@@ -1,5 +1,6 @@
 <script>
   import { detectDownloadPlatform } from './detect-platform'
+  import { getTwilightDownloadUrl } from './download-urls'
 
   // Handle platform selection
   const platformSections = document.querySelectorAll('.platform-section')
@@ -81,9 +82,8 @@
 
       for (const link of downloadLinks) {
         if (!link.id.includes('beta')) {
-          const href = link.getAttribute('href')
-          if (href && href.includes('/latest/download/')) {
-            const twilightHref = href.replace('/latest/download/', '/download/twilight-1/')
+          const twilightHref = getTwilightDownloadUrl(link.getAttribute('href') ?? '')
+          if (twilightHref) {
             link.setAttribute('href', twilightHref)
           }
         }
