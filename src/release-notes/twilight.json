@@ -1,14 +1,6 @@
 {
-  "version": "1.28t",
+  "version": "",
   "extra": "",
-  "fixes": [
-    {
-      "description": "Fixed DRM-protected content, such as videos on some streaming services, not playing. Zen builds are now signed for Widevine.",
-      "issue": 17511
-    }
-  ],
-  "changes": [
-    "Copying the current URL now copies it as plain text again, which pastes better in apps like Slack."
-  ],
+  "fixes": [],
   "features": []
 }

@@ -1831,5 +1831,40 @@
     "workflowId": 50426902647,
     "image": false,
     "date": "19/12/2026"
+  },
+  {
+    "version": "1.28b",
+    "extra": "This release marks a huge milestone for Zen. DRM-protected content now works! So you can watch your favorite streaming services right in Zen.\n\nMaking this happen takes time and resources, and Zen is built by a small team. If you enjoy Zen, please consider <a href=\"/donate\" class=\"zen-link\">supporting us with a donation</a>. Thank you!",
+    "fixes": [
+      {
+        "description": "Fixed DRM-protected content, such as videos or songs on some streaming services, not playing.",
+        "issue": 17511
+      },
+      {
+        "description": "Fixed Ctrl+L (Cmd+L on macOS) followed by Enter opening a top site instead of reloading the current page.",
+        "issue": 17495
+      },
+      {
+        "description": "Selecting part of the address in the developer toolbar now opens the address bar with the same part selected.",
+        "issue": 17489
+      },
+      "Improved startup and address bar performance and memory usage when having many tabs open.",
+      "Fixed right-to-left text, such as Hebrew and Arabic, appearing with its letters reversed on sites like X and YouTube.",
+      "Fixed incoming WebRTC calls failing to connect in some web-based phone systems.",
+      "Fixed tabs crashing on some websites that use certain SVG text effects.",
+      "Fixed a crash when deleting a large number of history entries in the Library window.",
+      "Fixed some websites showing a blank page after following a link.",
+      "More bug fixes and improvements."
+    ],
+    "changes": [
+      "Copying the current URL now copies it as plain text again, which pastes better in apps like Slack."
+    ],
+    "features": [
+      "Updated to Firefox 162.0.2",
+      "Boosts can now run your own JavaScript! Switch to the new JS tab in the Boosts editor to add scripts next to your CSS, then refresh the page to run them. For your security, Boosts with JavaScript can't be shared, imported or exported."
+    ],
+    "workflowId": 51200431875,
+    "image": false,
+    "date": "23/12/2026"
   }
 ]
