@@ -1863,6 +1863,12 @@
       "Updated to Firefox 162.0.2",
       "Boosts can now run your own JavaScript! Switch to the new JS tab in the Boosts editor to add scripts next to your CSS, then refresh the page to run them. For your security, Boosts with JavaScript can't be shared, imported or exported."
     ],
+    "security": [
+      [
+        "GHSA-p992-qpfc-x62r",
+        "https://github.com/zen-browser/desktop/security/advisories/GHSA-p992-qpfc-x62r"
+      ]
+    ],
     "workflowId": 51200431875,
     "image": false,
     "date": "23/12/2026"
