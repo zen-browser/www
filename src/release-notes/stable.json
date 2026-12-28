@@ -1560,5 +1560,317 @@
     "workflowId": 44224373786,
     "image": false,
     "date": "17/11/2026"
+  },
+  {
+    "version": "1.25b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Improved recovery from session backups, so spaces, pinned tabs and Essentials are less likely to be lost if session data is damaged.",
+        "issue": 14276
+      },
+      {
+        "description": "Fixed newly created spaces disappearing when switching away from them with the sidebar on the right side.",
+        "issue": 16630
+      },
+      {
+        "description": "Cmd/Ctrl+1-9 now skip glance tabs, so the shortcuts match the tabs shown in the sidebar.",
+        "issue": 12890
+      },
+      {
+        "description": "Fixed Cmd/Ctrl+T opening the floating URL bar instead of an extension's new tab page when an extension replaces it.",
+        "issue": 16692
+      },
+      {
+        "description": "The zoom level toast now only appears when you change the zoom with a keyboard shortcut, not when visiting sites with a different zoom level.",
+        "issue": 16703
+      },
+      {
+        "description": "Fixed the main window freezing when hovering the sidebar in compact mode with many tabs.",
+        "issue": 16727
+      },
+      {
+        "description": "Switching spaces and opening, closing or moving tabs now does less work, making them smoother.",
+        "issue": 16793
+      },
+      {
+        "description": "The playing media animation no longer uses resources while it is hidden or while the window is not focused.",
+        "issue": 16805
+      },
+      {
+        "description": "Fixed several memory leaks after closing windows or the Boosts editor.",
+        "issue": 16763
+      },
+      {
+        "description": "Kept the names of tabs renamed in Arc when importing from Arc.",
+        "issue": 16852
+      },
+      "Fixed the Windows taskbar staying visible over full-screen windows after switching back from another app.",
+      "Fixed Zen hanging on macOS 26 or later when opening Spotlight with many bookmarks.",
+      "Fixed low-resolution H.264 video being sent in WebRTC video calls with some services.",
+      "Fixed typing with an input method, such as Japanese or Korean, stopping after the first character in Canva Docs.",
+      "More bug fixes and improvements."
+    ],
+    "changes": [
+      "Glance now opens with Shift+click by default on new installs. Existing users keep their current shortcut, which can be changed in Settings.",
+      "On macOS, keyboard shortcuts assigned to Zen menu items in System Settings now replace the built-in shortcuts for those items.",
+      "Browsing history imported from Chrome now includes how often you visited each site, so your most visited sites rank higher in address bar suggestions."
+    ],
+    "features": [
+      "Updated to Firefox 161.0",
+      "Introducing Little Zen! A smaller, simpler Zen window, perfect for quick lookups and for links you only need for a moment.<br/><br/>Little Zen can be opened with a keyboard shortcut from any app, even while Zen isn't focused, and you can choose to have links from other apps open in it.",
+      "Zen now has its own settings window instead of using Firefox's preferences page.",
+      "Links can now be opened in a split view with Alt+click (Option+click on macOS), and in Little Zen with Ctrl+Alt+click (Cmd+Option+click on macOS).",
+      "Added support for importing from Dia on Windows.",
+      "Zen can now save and autofill credit card security codes (CVV/CVC). This is rolling out gradually."
+    ],
+    "security": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-131/",
+    "workflowId": 46268127976,
+    "image": false,
+    "date": "27/11/2026"
+  },
+  {
+    "version": "1.25.1b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed Little Zen's hidden helper window on macOS showing up on every space, which broke space switching with tools like yabai and Stage Manager.",
+        "issue": 16906
+      },
+      {
+        "description": "Fixed the Little Zen address bar being clipped on some Linux setups, such as niri on Wayland.",
+        "issue": 16878
+      },
+      {
+        "description": "Fixed Little Zen opening endlessly after clicking an email link in a PDF.",
+        "issue": 16999
+      },
+      {
+        "description": "Inactive spaces are no longer visible to assistive technology.",
+        "issue": 16981
+      },
+      {
+        "description": "Fixed Cmd/Ctrl+T opening a new page instead of the floating URL bar when an extension manages the new tab page.",
+        "issue": 16893
+      },
+      "Fixed some macOS updates that need an administrator password failing and leaving Zen closed.",
+      "Fixed WebGL failing on some older Macs, which stopped some games and sites from loading.",
+      "Fixed insecure requests not being upgraded to HTTPS on some sites.",
+      "Fixed distorted popup menus and a severe memory leak on some KDE Plasma systems using Wayland, mostly with AMD graphics.",
+      "More bug fixes and improvements."
+    ],
+    "features": [
+      "Updated to Firefox 161.0.1",
+      "Added a customizable shortcut to open settings on Windows and Linux (Ctrl+, by default).",
+      "Zen's interface on macOS now appears in your system language in system menus and dialogs."
+    ],
+    "workflowId": 47375510574,
+    "image": false,
+    "date": "04/12/2026"
+  },
+  {
+    "version": "1.26b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed bookmark menus being empty on macOS Tahoe.",
+        "issue": 17043
+      },
+      {
+        "description": "Fixed the floating search bar being very laggy.",
+        "issue": 16671
+      },
+      {
+        "description": "Fixed pressing Ctrl+B twice in sites like Google Docs opening the bookmarks sidebar.",
+        "issue": 17028
+      },
+      {
+        "description": "Fixed 1Password not autofilling logins in Little Zen.",
+        "issue": 17030
+      },
+      {
+        "description": "Little Zen no longer opens with the sidebar that is open in the main window.",
+        "issue": 17076
+      },
+      {
+        "description": "Fixed tabs moved from Little Zen to a space missing from session restore.",
+        "issue": 17087
+      },
+      {
+        "description": "The Little Zen address bar can now be dragged to move the window without selecting the URL.",
+        "issue": 17061
+      },
+      {
+        "description": "Pinned split views now show the unload button on hover.",
+        "issue": 16182
+      },
+      {
+        "description": "Muted tabs now show a slashed speaker icon, making them easier to tell apart from playing tabs.",
+        "issue": 17012
+      },
+      {
+        "description": "Fixed Live Folders sometimes showing outdated results.",
+        "issue": 17107
+      },
+      {
+        "description": "Fixed the loading bar reacting to tabs loading in the background.",
+        "issue": 17125
+      },
+      "Fixed the page jumping out of view while typing on some sites, such as the New York Times crossword.",
+      "Fixed context menu items sometimes appearing blank after an update.",
+      "Fixed address bar results covering the address bar in macOS full screen when the menu bar is shown.",
+      "Fixed some HDR videos looking washed out in full screen on Windows with a non-HDR display.",
+      "Windows are now restored to their saved positions on GNOME 51 and later.",
+      "More bug fixes and improvements."
+    ],
+    "features": [
+      "Updated to Firefox 162.0",
+      "Split views have been reworked! Each pane now has its own toolbar with its address, site information and a layout menu to move panes, add a split on any side, separate a tab, or switch between stacked and side by side layouts.<br/><br/>Pane toolbars take the color of their page, which can be turned off in Settings.",
+      "Spaces can now be locked! Right-click a space and choose \"Lock Space\" > \"Lock This Space\" to hide its tabs until you confirm it's you with Touch ID or your password on macOS, or Windows Hello or your PIN on Windows.<br/><br/>Locked spaces lock again when your computer sleeps or after 5 minutes of inactivity, and you can lock them at any time with \"Lock Now\". One unlock opens every locked space in every window.",
+      "Introducing Developer Mode! Pages served from localhost now show a toolbar with the full URL and quick access to the Inspector, Web Console and Network Monitor. It can be turned off for any site from its site information panel.",
+      "On macOS, right-clicking text now selects the word or link under the pointer, like other macOS apps.",
+      "On macOS, \"Use Selection for Find\" (Cmd+E) is now in the Edit menu."
+    ],
+    "security": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/",
+    "workflowId": 48284892979,
+    "image": false,
+    "date": "08/12/2026"
+  },
+  {
+    "version": "1.27b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed a crash when renaming a tab.",
+        "issue": 16537
+      },
+      {
+        "description": "Fixed dragging Little Zen by its address bar opening the address for editing when released.",
+        "issue": 17199
+      },
+      {
+        "description": "Fixed the floating address bar leaving an empty box behind when resizing a new window.",
+        "issue": 17212
+      },
+      {
+        "description": "Fixed the \"Add New Container\" popup being unusable when the window is maximized.",
+        "issue": 17229
+      },
+      {
+        "description": "Fixed the compact mode sidebar staying open while a tooltip is shown.",
+        "issue": 16525
+      },
+      {
+        "description": "Fixed the split preview staying open on the wrong side after quickly dragging a tab out of the sidebar.",
+        "issue": 17203
+      },
+      {
+        "description": "Fixed the Bookmarks sidebar shifting off screen when entering a split view with the sidebar on the right.",
+        "issue": 17261
+      },
+      {
+        "description": "The Library now notices downloaded files that were moved or deleted outside of Zen.",
+        "issue": 15913
+      },
+      {
+        "description": "Fixed RSS 1.0 Live Folders, such as Nature and Slashdot, loading empty.",
+        "issue": 13952
+      },
+      {
+        "description": "Fixed spaces imported from Arc having their pinned tabs in reverse order and their folders at the end.",
+        "issue": 17301
+      },
+      {
+        "description": "Fixed closed windows sometimes staying in memory on macOS.",
+        "issue": 17210
+      },
+      "Fixed Zen sometimes freezing for up to 30 seconds after starting on Windows, most often after an update.",
+      "Fixed the screen sharing prompt listing every open tab, making it hard to find a window or screen to share.",
+      "Fixed MitID chip security keys not being detected on Linux.",
+      "Fixed the macOS Now Playing widget not showing the playback position and duration after seeking in videos.",
+      "More bug fixes and improvements."
+    ],
+    "changes": [
+      "The \"Move Tab\" context menu has been cleaned up. It now lists your spaces grouped by profile, and each space lets you move tabs to its pinned tabs, today's tabs or any of its folders. The separate \"Move to Folder\" menu has been merged into it.",
+      "The developer toolbar is no longer shown in Little Zen, which already shows the page address."
+    ],
+    "features": [
+      "Updated to Firefox 162.0.1",
+      "Introducing Integrations! Hover a pinned tab or an Essential to see what's new on it without switching tabs: upcoming events on Google Calendar, unread mail on Gmail, recent pages on Notion and recent files on Figma. You can also create a new event, message, page or file right from the preview.<br/><br/>Google Calendar Essentials can show the time until your next meeting, with a button to join it once it starts. Pull requests in a GitHub Live Folder show their status and checks when hovered.<br/><br/>Integrations use each tab's own session, so nothing is sent anywhere else. Each one can be turned on or off in Settings > Integrations.",
+      "Introducing site search! Type the name or address of a site like YouTube, GitHub, Reddit or Wikipedia in the address bar and press Tab to search it directly. It also works with your installed search engines and their keywords.",
+      "Split views can now be added to Essentials! Add them from the tab context menu or by dragging them into Essentials, and they show up as a single tile with the icons of each pane.",
+      "Added \"Pin to Folder\" actions to the command bar. Press Ctrl+L (Cmd+L on macOS), type \"pin\" and part of a folder's name to move the current tab straight into that folder, even in another space.",
+      "Added a \"Rename Tab\" keyboard shortcut. It has no key by default and can be set in Settings."
+    ],
+    "security": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/",
+    "workflowId": 50136745644,
+    "image": false,
+    "date": "16/12/2026"
+  },
+  {
+    "version": "1.27.1b",
+    "extra": "",
+    "fixes": [
+      {
+        "description": "Fixed several theme issues introduced in 1.27b.",
+        "issue": 17409
+      },
+      {
+        "description": "Fixed Little Zen not closing when opening a shared item.",
+        "issue": 17421
+      },
+      {
+        "description": "Zen no longer preloads a new tab page in the background when it isn't needed, saving memory.",
+        "issue": 17394
+      },
+      "More bug fixes and improvements."
+    ],
+    "features": [
+      "Restoring a backup now keeps your mods, Boosts, Live Folders and other Zen settings."
+    ],
+    "workflowId": 50426902647,
+    "image": false,
+    "date": "19/12/2026"
+  },
+  {
+    "version": "1.28b",
+    "extra": "This release marks a huge milestone for Zen. DRM-protected content now works! So you can watch your favorite streaming services right in Zen.\n\nMaking this happen takes time and resources, and Zen is built by a small team. If you enjoy Zen, please consider <a href=\"/donate\" class=\"zen-link\">supporting us with a donation</a>. Thank you!",
+    "fixes": [
+      {
+        "description": "Fixed DRM-protected content, such as videos or songs on some streaming services, not playing.",
+        "issue": 17511
+      },
+      {
+        "description": "Fixed Ctrl+L (Cmd+L on macOS) followed by Enter opening a top site instead of reloading the current page.",
+        "issue": 17495
+      },
+      {
+        "description": "Selecting part of the address in the developer toolbar now opens the address bar with the same part selected.",
+        "issue": 17489
+      },
+      "Improved startup and address bar performance and memory usage when having many tabs open.",
+      "Fixed right-to-left text, such as Hebrew and Arabic, appearing with its letters reversed on sites like X and YouTube.",
+      "Fixed incoming WebRTC calls failing to connect in some web-based phone systems.",
+      "Fixed tabs crashing on some websites that use certain SVG text effects.",
+      "Fixed a crash when deleting a large number of history entries in the Library window.",
+      "Fixed some websites showing a blank page after following a link.",
+      "More bug fixes and improvements."
+    ],
+    "changes": [
+      "Copying the current URL now copies it as plain text again, which pastes better in apps like Slack."
+    ],
+    "features": [
+      "Updated to Firefox 162.0.2",
+      "Boosts can now run your own JavaScript! Switch to the new JS tab in the Boosts editor to add scripts next to your CSS, then refresh the page to run them. For your security, Boosts with JavaScript can't be shared, imported or exported."
+    ],
+    "security": [
+      [
+        "GHSA-p992-qpfc-x62r",
+        "https://github.com/zen-browser/desktop/security/advisories/GHSA-p992-qpfc-x62r"
+      ]
+    ],
+    "workflowId": 51200431875,
+    "image": false,
+    "date": "23/12/2026"
   }
 ]
