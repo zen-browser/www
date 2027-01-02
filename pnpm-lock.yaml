@@ -89,8 +89,8 @@ importers:
         specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.4)
       animejs:
-        specifier: 4.5.0
-        version: 4.5.0
+        specifier: 5.1.0
+        version: 5.1.0
       astro:
         specifier: 7.5.3
         version: 7.5.3(@types/node@26.6.5)(@typescript-eslint/types@8.76.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
@@ -2628,8 +2628,8 @@ packages:
     resolution: {integrity: sha512-KLcsDhqf1XRrJmJr+9I/C0EX2K+sGrAGZFgkmd84c8TJO9zJBu+/kFInjazu1KfJWFhWDKdRWkpBzEs7s35DVA==}
     hasBin: true
 
-  animejs@4.5.0:
-    resolution: {integrity: sha512-NQimYX+lz8WaXonGS9zVVoviCIAjONeJayxacUditaivYLqyXgGjFKjuyl0aUUhFKm5MriX9ty1TGovNzoJQWA==}
+  animejs@5.1.0:
+    resolution: {integrity: sha512-T/4rpAwK5rkdZ5qtmMThPm5nW1pkFvPRWN2iU3Inqp4LfJSwGdLCx+keG13hAxbiar9I6EdcIBe7lP5DdzrOsg==}
     peerDependencies:
       '@types/three': '>=0.150.0'
       three: '>=0.150.0'
@@ -7306,7 +7306,7 @@ snapshots:
 
   '@types/animejs@4.0.0':
     dependencies:
-      animejs: 4.5.0
+      animejs: 5.1.0
     transitivePeerDependencies:
       - '@types/three'
       - three
@@ -7730,7 +7730,7 @@ snapshots:
     dependencies:
       process-ancestry: 0.1.0
 
-  animejs@4.5.0: {}
+  animejs@5.1.0: {}
 
   ansi-regex@5.0.1: {}
 
