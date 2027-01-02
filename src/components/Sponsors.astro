@@ -30,6 +30,34 @@ const {
       </p>
     </div>
     <div class="sponsors__sponsor relative flex flex-wrap items-center justify-center gap-8 md:gap-12">
+      <div class="flex basis-full justify-center">
+        <a
+          href={sponsors.sponsors['blip'].url}
+          target="_blank"
+          class="flex w-fit items-center gap-3"
+          style="transform: translateY(20px); opacity: 0.001; filter: blur(4px)"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 32 32"
+            class="size-16"
+            aria-hidden="true"
+          >
+            <mask id="blip-logo-mask">
+              <rect width="32" height="32" fill="#fff"></rect>
+              <path
+                d="M13.67 7.88A8.45 8.45 0 0 1 24.20 13.96"
+                fill="none"
+                stroke="#000"
+                stroke-width="4.12"
+                stroke-linecap="round"
+              ></path>
+            </mask>
+            <circle cx="16" cy="16" r="13" fill="currentColor" mask="url(#blip-logo-mask)"></circle>
+          </svg>
+          <span class="text-5xl font-bold">{sponsors.sponsors['blip'].name}</span>
+        </a>
+      </div>
       <a href={sponsors.sponsors['blacksmith'].url} target="_blank" class="w-fit">
         <Image
           src={blacksmithLogo}

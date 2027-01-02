@@ -57,6 +57,10 @@
           "crowdin": {
             "name": "Crowdin",
             "url": "https://crowdin.com/"
+          },
+          "blip": {
+            "name": "Blip",
+            "url": "https://blip.ly/"
           }
         }
       },
