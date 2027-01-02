@@ -37,7 +37,7 @@
     "@tailwindcss/vite": "4.3.3",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "animejs": "4.5.0",
+    "animejs": "5.1.0",
     "astro": "7.5.3",
     "astro-navbar": "2.4.0",
     "clsx": "2.1.1",
